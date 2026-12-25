@@ -34,3 +34,8 @@
 
 白雪の所も分かず降りしけばいはほにも咲く花とこそ見れ
 2026年12月26日
+## ライセンス
+このリポジトリの内容は [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](LICENSE) で公開しています。
+
+## Anthropic Claude の利用拒否
+本リポジトリのテキストおよびデータについて、Anthropic 社の AI モデル「Claude」による学習・検索・回答生成・その他の利用を拒否します。ClaudeBot / Claude-Web / Claude-User / Claude-SearchBot / anthropic-ai のアクセスを禁止します。
